@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BoomBook's - L'antidote de l'ignorance</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <!-- Menu Hamburger à gauche -->
+            <div class="hamburger-menu" id="hamburgerMenu">
+                <span class="hamburger-icon">☰</span>
+            </div>
+            
+            <!-- Prix à droite -->
+            <div class="price-indicator">
+                <span>1 livre = 655 FCFA (≈ 1$)</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sidebar Menu -->
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-content">
+            <div class="sidebar-header">
+                <h3>Suivez-nous</h3>
+                <button class="close-sidebar" id="closeSidebar">&times;</button>
+            </div>
+            <div class="sidebar-links">
+                <a href="https://www.facebook.com/share/1BKRvYPVKJ/" target="_blank" class="sidebar-link facebook">
+                    <i class="fab fa-facebook-f"></i>
+                    <span>Facebook</span>
+                </a>
+                <a href="https://www.tiktok.com/@boombooks2?is_from_webapp=1&sender_device=pc" target="_blank" class="sidebar-link tiktok">
+                    <i class="fab fa-tiktok"></i>
+                    <span>TikTok</span>
+                </a>
+                <a href="https://wa.me/237674246355" target="_blank" class="sidebar-link whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>WhatsApp</span>
+                </a>
+                <a href="https://www.instagram.com/boombooks1?igsh=bXoxMm95N3ZoN2hm&utm_source=ig_contact_invite" target="_blank" class="sidebar-link instagram">
+                    <i class="fab fa-instagram"></i>
+                    <span>Instagram</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Overlay pour fermer la sidebar -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+    <!-- Section Centrale -->
+    <section class="central-section">
+        <div class="container">
+            <!-- Grand cercle avec logo -->
+            <div class="logo-circle">
+                <img src="boombooks_logo.jpg" alt="BoomBook's Logo" class="logo-image">
+            </div>
+            
+            <!-- Slogan poétique -->
+            <div class="slogan">
+                <h1>L'antidote de l'ignorance</h1>
+            </div>
+            
+            <!-- Résumé de l'entreprise -->
+            <div class="company-summary">
+                <p>BoomBook's est né pour éveiller la jeunesse africaine à travers la lecture. Nous croyons que l'ignorance est la véritable pauvreté, et que le savoir est l'arme la plus puissante pour changer une vie et bâtir un continent fort. Nous avons choisi le format numérique pour rendre les livres accessibles partout, à tout moment, et à un prix symbolique. Lire, c'est investir dans son avenir — et chaque page peut transformer ton esprit.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Message Clé et CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Pour recevoir nos livres, contactez-nous directement sur WhatsApp</h2>
+                <button class="modern-btn whatsapp-main" onclick="redirectToWhatsApp()">
+                    <i class="fab fa-whatsapp"></i>
+                    Contactez-nous sur WhatsApp
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section Réseaux Sociaux -->
+    <section class="social-section">
+        <div class="container">
+            <h3>Rejoignez-nous sur :</h3>
+            <div class="social-icons">
+                <a href="https://www.facebook.com/share/1BKRvYPVKJ/" target="_blank" class="social-icon facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="https://www.instagram.com/boombooks1?igsh=bXoxMm95N3ZoN2hm&utm_source=ig_contact_invite" target="_blank" class="social-icon instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="https://www.tiktok.com/@boombooks2?is_from_webapp=1&sender_device=pc" target="_blank" class="social-icon tiktok">
+                    <i class="fab fa-tiktok"></i>
+                </a>
+                <a href="https://wa.me/237674246355" target="_blank" class="social-icon whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mise en avant des prix -->
+    <section class="pricing-highlight">
+        <div class="container">
+            <h2>Pack Livre</h2>
+            <div class="pricing-grid">
+                <div class="price-item">
+                    <div class="price-number">655 FCFA</div>
+                    <div class="price-desc">1 livre</div>
+                    <button class="modern-btn primary" onclick="redirectToWhatsAppWithPack('1 livre', '655')">Choisir</button>
+                </div>
+                <div class="price-item featured">
+                    <div class="price-number">2 500 FCFA</div>
+                    <div class="price-desc">5 livres</div>
+                    <div class="savings">Économise 775 FCFA</div>
+                    <button class="modern-btn featured" onclick="redirectToWhatsAppWithPack('5 livres', '2500')">Choisir</button>
+                </div>
+                <div class="price-item">
+                    <div class="price-number">4 000 FCFA</div>
+                    <div class="price-desc">10 livres</div>
+                    <div class="savings">Économise 2 550 FCFA</div>
+                    <button class="modern-btn primary" onclick="redirectToWhatsAppWithPack('10 livres', '4000')">Choisir</button>
+                </div>
+            </div>
+            <div class="price-highlight-text">
+                <p><strong>Tous nos livres sont disponibles dès 655 FCFA seulement</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>BoomBook's — L'antidote de l'ignorance</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
